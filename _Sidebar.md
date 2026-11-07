@@ -9,3 +9,4 @@
 - [0003 Redis for ephemeral shared state](ADR-0003-Redis-for-ephemeral-shared-state)
 - [0004 Lavalink for audio](ADR-0004-Lavalink-for-audio)
 - [0005 Feature modules and one definition per command](ADR-0005-Feature-modules-and-one-definition-per-command)
+- [0006 Message components described as data](ADR-0006-Message-components-described-as-data)
