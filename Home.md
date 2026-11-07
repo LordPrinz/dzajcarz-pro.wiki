@@ -93,3 +93,4 @@ The music module needs Lavalink as well:
 | [0004](ADR-0004-Lavalink-for-audio) | Lavalink for audio | accepted |
 | [0005](ADR-0005-Feature-modules-and-one-definition-per-command) | Feature modules and one definition per command | accepted |
 | [0006](ADR-0006-Message-components-described-as-data) | Message components described as data | accepted |
+| [0007](ADR-0007-Commands-in-DMs-and-as-a-user-installed-app) | Commands in DMs and as a user-installed app | accepted |
