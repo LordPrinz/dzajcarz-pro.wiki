@@ -11,3 +11,4 @@
 - [0005 Feature modules and one definition per command](ADR-0005-Feature-modules-and-one-definition-per-command)
 - [0006 Message components described as data](ADR-0006-Message-components-described-as-data)
 - [0007 Commands in DMs and as a user-installed app](ADR-0007-Commands-in-DMs-and-as-a-user-installed-app)
+- [0008 Riot API clients: a wrapper for Valorant, plain fetch for League](ADR-0008-Riot-API-clients-a-wrapper-for-Valorant,-plain-fetch-for-League)
