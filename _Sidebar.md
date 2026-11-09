@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Contributing](Contributing)
+- [Deployment](Deployment)
 - [Design](Design)
 
 **Architecture decision records**
