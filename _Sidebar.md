@@ -13,3 +13,5 @@
 - [0006 Message components described as data](ADR-0006-Message-components-described-as-data)
 - [0007 Commands in DMs and as a user-installed app](ADR-0007-Commands-in-DMs-and-as-a-user-installed-app)
 - [0008 Riot API clients: a wrapper for Valorant, plain fetch for League](ADR-0008-Riot-API-clients-a-wrapper-for-Valorant,-plain-fetch-for-League)
+- [0009 Web panel as a separate process](ADR-0009-Web-panel-as-a-separate-process)
+- [0010 Mentions from the web panel](ADR-0010-Mentions-from-the-web-panel)

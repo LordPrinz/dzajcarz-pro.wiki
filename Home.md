@@ -117,9 +117,11 @@ history needs a production key (ADR 8).
 | --- | --- | --- |
 | [0001](ADR-0001-Monorepo-on-Bun-workspaces) | Monorepo on Bun workspaces | accepted |
 | [0002](ADR-0002-Bun-built-ins-over-libraries) | Bun built-ins over libraries | accepted |
-| [0003](ADR-0003-Redis-for-ephemeral-shared-state) | Redis for ephemeral shared state | accepted |
+| [0003](ADR-0003-Redis-for-ephemeral-shared-state) | Redis for ephemeral shared state | accepted, amended by [ADR 9](0009-web-panel-as-a-separate-process.md) (`PubSub` port) |
 | [0004](ADR-0004-Lavalink-for-audio) | Lavalink for audio | accepted |
 | [0005](ADR-0005-Feature-modules-and-one-definition-per-command) | Feature modules and one definition per command | accepted |
 | [0006](ADR-0006-Message-components-described-as-data) | Message components described as data | accepted |
 | [0007](ADR-0007-Commands-in-DMs-and-as-a-user-installed-app) | Commands in DMs and as a user-installed app | accepted |
 | [0008](ADR-0008-Riot-API-clients-a-wrapper-for-Valorant,-plain-fetch-for-League) | Riot API clients: a wrapper for Valorant, plain fetch for League | accepted |
+| [0009](ADR-0009-Web-panel-as-a-separate-process) | Web panel as a separate process | accepted |
+| [0010](ADR-0010-Mentions-from-the-web-panel) | Mentions from the web panel | accepted |

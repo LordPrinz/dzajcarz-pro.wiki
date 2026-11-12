@@ -1,6 +1,6 @@
 # 3. Redis for ephemeral shared state
 
-- **Status:** accepted
+- **Status:** accepted, amended by [ADR 9](ADR-0009-Web-panel-as-a-separate-process) (`PubSub` port)
 - **Date:** 2026-11-06
 
 ## Context
