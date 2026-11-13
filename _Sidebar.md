@@ -15,3 +15,4 @@
 - [0008 Riot API clients: a wrapper for Valorant, plain fetch for League](ADR-0008-Riot-API-clients-a-wrapper-for-Valorant,-plain-fetch-for-League)
 - [0009 Web panel as a separate process](ADR-0009-Web-panel-as-a-separate-process)
 - [0010 Mentions from the web panel](ADR-0010-Mentions-from-the-web-panel)
+- [0011 Languages](ADR-0011-Languages)
